@@ -1,0 +1,17 @@
+# 个人资料卡
+import time
+print("个人资料卡登记开始！")
+q = input("请输入你的姓名：")
+w = input("请输入你的年龄：")
+y = int(w)
+e = input("请输入你所在城市：")
+r = input("请输入你的学习目标：")
+t = input("请输入你每天的学习时间")
+u = int(t)
+time.sleep(3)
+print("个人资料卡")
+print("姓名：", q)
+print("年龄：", y)
+print("城市：", e)
+print("学习目标：", r)
+print("每天的学习时间：", u)
