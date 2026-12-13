@@ -1,0 +1,17 @@
+# 代码练习
+import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
+
+df = pd.read_csv("XAU_1m_data.csv", sep=";")
+df["Date"] = pd.to_datetime(df["Date"])
+df_pic = df.head(500)
+
+plt.plot(df_pic["Date"], df_pic["Close"], color="red", label="售票机")
+plt.xlabel("时间")
+plt.ylabel("价格")
+plt.title("xau收盘价")
+
+plt.legend()
+plt.grid(True)
+plt.show()
