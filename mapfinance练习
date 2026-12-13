@@ -1,0 +1,14 @@
+import mplfinance as mpf
+import pandas as pd
+df = pd.read_csv("XAU_1m_data.csv", sep=";")
+
+df["Date"] = pd.to_datetime(df["Date"])
+df = df.set_index("Date")
+df_pic = df.tail(500)
+mpf.plot(df_pic,
+         type="candle",
+         volume=True,
+         style="yahoo",
+         title="xau500k线图")
+# 配色风格，还有 'charles','binance' 等
+#改了好多道报错，哭了 单词 拼写 ，加不加引号，名称错误，格式未修改等等
